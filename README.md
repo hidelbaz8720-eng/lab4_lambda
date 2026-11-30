@@ -84,9 +84,6 @@ Ce dépôt regroupe les solutions, explications et commandes d'exécution des si
 - Faire signaler un changement d'état par un autre thread.
 - Comprendre le verrou du moniteur.
 
-### Classes
-- `Customer.java` : solde, retrait et dépôt.
-- `Test.java` : lancement des threads de retrait et de dépôt.
 
 <img width="1920" height="1080" alt="ex4" src="https://github.com/user-attachments/assets/1aa635f6-ee40-4cf8-96b3-aafae72a8c89" />
 
@@ -114,7 +111,6 @@ Ce dépôt regroupe les solutions, explications et commandes d'exécution des si
 - `TestGare.java` : scénario avec cinq passagers et un train de trois places.
 
 <img width="1920" height="1080" alt="ex5" src="https://github.com/user-attachments/assets/dd4f0740-8a24-4686-a826-6151e4fbae60" />
-`
 
 ### Scénario
 1. Cinq passagers arrivent et attendent.
@@ -144,7 +140,7 @@ Ce dépôt regroupe les solutions, explications et commandes d'exécution des si
 - `CarPark.java` : parking partagé, capacité libre et méthodes `arrive()` / `depart()`.
 - `Cars.java` : tâche `Runnable` représentant une voiture.
 
-```
+
 <img width="1920" height="1080" alt="ex6" src="https://github.com/user-attachments/assets/719fedf7-83b0-4934-ae9c-b03cb38cdd87" />
 
 ### Scénario
@@ -180,9 +176,6 @@ Ce dépôt regroupe les solutions, explications et commandes d'exécution des si
 | `notifyAll()` | Réveille tous les threads en attente sur le moniteur. |
 
 ---
-
-
-
 
 ## Conclusion
 
